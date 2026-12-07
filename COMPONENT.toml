@@ -4,8 +4,3 @@ version = "0.1.0"
 category = "gui-platform"
 description = "SigmaOS GTK4 — modern GTK4 UI toolkit integration"
 
-[consolidation]
-status = "consolidated"
-into = "SigmaOS-GTK-"
-date = "2026-12-04"
-note = "Template scaffold merged into SigmaOS-GTK- (sigma_hub family plan); repo archived (reversible via unarchive)."
