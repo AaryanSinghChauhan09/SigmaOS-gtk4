@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gtk4-maintenance
-description: Maintain SigmaOS-gtk4 (system): SigmaOS GTK4 — modern GTK4 UI toolkit integration
+description: "Maintain SigmaOS-gtk4 (system): SigmaOS GTK4 — modern GTK4 UI toolkit integration"
 ---
 
 # SigmaOS-gtk4 Maintenance & Parity Skill
