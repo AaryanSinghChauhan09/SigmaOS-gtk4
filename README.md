@@ -16,8 +16,8 @@ GPL-3.0-or-later
 
 Related SigmaOS **gui-platform** repositories:
 
-- [SigmaOS-deskgap](../SigmaOS-deskgap/README.md) — SigmaOS DeskGap — desktop app framework using system WebView
-- [SigmaOS-electrobun](../SigmaOS-electrobun/README.md) — SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework
-- [SigmaOS-fyne](../SigmaOS-fyne/README.md) — SigmaOS Fyne — Go-based cross-platform GUI toolkit
-- [SigmaOS-gluon](../SigmaOS-gluon/README.md) — SigmaOS Gluon — framework for building JS desktop apps
-- [SigmaOS-libadwaita](../SigmaOS-libadwaita/README.md) — SigmaOS libadwaita — GNOME modern UI library integration
+- [SigmaOS-deskgap](https://github.com/AaryanSinghChauhan09/SigmaOS-deskgap) — SigmaOS DeskGap — desktop app framework using system WebView
+- [SigmaOS-electrobun](https://github.com/AaryanSinghChauhan09/SigmaOS-electrobun) — SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework
+- [SigmaOS-fyne](https://github.com/AaryanSinghChauhan09/SigmaOS-fyne) — SigmaOS Fyne — Go-based cross-platform GUI toolkit
+- [SigmaOS-gluon](https://github.com/AaryanSinghChauhan09/SigmaOS-gluon) — SigmaOS Gluon — framework for building JS desktop apps
+- [SigmaOS-libadwaita](https://github.com/AaryanSinghChauhan09/SigmaOS-libadwaita) — SigmaOS libadwaita — GNOME modern UI library integration
