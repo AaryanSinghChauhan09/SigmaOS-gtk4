@@ -4,3 +4,5 @@ version = "0.1.0"
 category = "gui-platform"
 description = "SigmaOS GTK4 — modern GTK4 UI toolkit integration"
 
+[maturity]
+status = "implemented"
