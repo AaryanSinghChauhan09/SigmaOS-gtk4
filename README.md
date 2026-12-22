@@ -1,6 +1,6 @@
 # SigmaOS-gtk4
 
-- **Description:** SigmaOS GTK4 — modern GTK4 UI toolkit integration
+- **Description:** GTK4 integration for SigmaOS
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~309 non-empty LOC
 - **Tests:** none detected
