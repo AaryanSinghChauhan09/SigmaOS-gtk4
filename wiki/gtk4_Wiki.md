@@ -6,7 +6,7 @@ SigmaOS GTK4 — modern GTK4 UI toolkit integration
 
 SigmaOS-gtk4 is a SigmaOS component. **Category:** gui-platform
 
-**Provides:** (none declared)
+**Provides:** `gtk4`, `sigmaos-gtk4`
 
 **Depends on:** (none)
 

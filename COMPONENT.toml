@@ -4,5 +4,9 @@ version = "0.1.0"
 category = "gui-platform"
 description = "GTK4 integration for SigmaOS"
 
+[contract]
+provides = ["gtk4", "sigmaos-gtk4"]
+depends_on = []
+
 [maturity]
 status = "implemented"
