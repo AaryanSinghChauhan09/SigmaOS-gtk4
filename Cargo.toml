@@ -3,7 +3,7 @@ name = "sigmaos_gtk4"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS GTK4 — modern GTK4 UI toolkit integration"
+description = "GTK4 integration for SigmaOS"
 
 [[bin]]
 name = "gtk4"
