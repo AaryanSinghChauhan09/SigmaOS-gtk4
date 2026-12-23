@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-gtk4"
 version = "0.1.0"
-category = "gui-platform"
+category = "GUI Frameworks"
 description = "GTK4 integration for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
