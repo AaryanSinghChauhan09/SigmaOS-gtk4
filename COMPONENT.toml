@@ -3,6 +3,7 @@ name = "SigmaOS-gtk4"
 version = "0.1.0"
 category = "gui-platform"
 description = "GTK4 integration for SigmaOS"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [contract]
@@ -11,3 +12,4 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
+test_evidence = "component-ci workflow runs fmt/clippy/build/test"
