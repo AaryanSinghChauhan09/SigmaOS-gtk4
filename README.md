@@ -4,6 +4,7 @@
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~309 non-empty LOC
 - **Tests:** none detected
+- **Provides:** `gtk4`, `sigmaos-gtk4`
 
 ## CLI
 
